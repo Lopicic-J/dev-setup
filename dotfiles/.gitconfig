@@ -1,0 +1,10 @@
+[user]
+	name = Lopicic-J
+	email = julijan.lopicic@hotmail.com
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
+[core]
+	autocrlf = input
+	editor = nano
